@@ -1,0 +1,12 @@
+.venv/
+Assignment3-data/
+Assignment4-data/
+PLAN_HW4.md
+DECISIONS.md
+*.pdf
+scripts/*_remote.sh
+logs/
+.DS_Store
+__pycache__/
+*.pyc
+
