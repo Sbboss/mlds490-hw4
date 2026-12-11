@@ -45,3 +45,14 @@ T-S5: BO best-so-far curve leads early; GA catches up by later unique-evaluation
 T-S6: NOT RUN (time) if not all CP4 work is complete; prediction if run: activation effect is not fully separable from B but relu/tanh dominate sigmoid at low B.
 T-S7: NOT RUN (time) if not all CP4 work is complete; prediction if run: scaling lr with sqrt(B/128) reduces but does not fully remove the small-B advantage.
 
+## Post-CP4 Audit Addendum (appended; prior predictions unchanged)
+
+T-S7 (lr confound, required rerun): On grid `B in {16,64,256,1024}` x activations `{relu,sigmoid,tanh}` x `lr in {0.3,1.0,3.0}` x seeds `{0,1,2}` with frozen convergence rule: (a) for each activation, best-lr F1 at `B=1024` exceeds its `lr=0.3` F1 by at least `0.02`; (b) for each activation, the `B=16` vs `B=1024` gap at best lr is smaller than at `lr=0.3`; (c) for relu, best B at its best lr is still `<=64`.
+T-S8 (post hoc diagnostic): With PATIENCE=40, MIN_EPOCHS=30, MAX_EPOCHS=300 on cells `sigmoid B in {96,128,256,1024}`, `tanh B in {384,512,768}`, and `relu B=1024`, 5 seeds each, the mean F1 for `sigmoid B=128` and `tanh B=512` each increases by at least `0.02` vs frozen-rule means.
+T-G9 (re-test strict): At 30 unique evaluations and repeats median, GA best-so-far is `>=` random-search best-so-far (strict clause).
+T-B4 (re-test strict): At 30 unique evaluations and repeats median, BO best-so-far is `>=` random-search best-so-far (strict clause).
+T-S5 clause C1: BO median at 30 unique evaluations is `>=` random median.
+T-S5 clause C2: GA median at 30 unique evaluations is `>=` random median.
+T-S5 clause C3: There exists an evaluation index where GA median first exceeds random median.
+T-S5 clause C4: At final compared budget, BO median is `>=` GA median.
+
