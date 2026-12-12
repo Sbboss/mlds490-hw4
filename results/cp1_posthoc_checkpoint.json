@@ -1,0 +1,10 @@
+{
+  "frozen_setting": {
+    "preprocessing": "inverted",
+    "lr": 0.3
+  },
+  "frozen_9cell_table_csv": "results/frozen_9cell_table.csv",
+  "nonconv_or_diverged_cells": [],
+  "boundary_summary_csv": "results/lr_boundary_posthoc_summary.csv",
+  "tc4b_json": "results/tc4b_posthoc.json"
+}

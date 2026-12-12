@@ -1,0 +1,58 @@
+[
+  {
+    "id": "T-S1",
+    "what": "consistency check vs pilot landscape (not independent)",
+    "prediction": "grid best aligns with pilot trend and low-B optimum",
+    "measured": "grid_best=(B=16,act=relu), pilot_best=(B=16,act=relu), per_act_best_B={'relu': 16, 'sigmoid': 16, 'tanh': 16}",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-S2",
+    "what": "noise study of selected configs and top-5 ranking",
+    "prediction": "nontrivial seed noise affects ranking",
+    "measured": "selected=[('ga', 0.9678853104273071, 0.9660163393208414, 0.001160287629899148), ('bo', 0.9678853104273071, 0.9660163393208414, 0.001160287629899148)], top5_overlap_seed0_vs_mean=3/5",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-S3",
+    "what": "validation/test selection bias",
+    "prediction": "test within ~1-2 points of validation",
+    "measured": "ga_gap=0.003945, bo_gap=0.003945",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-S4",
+    "what": "final retrain sanity",
+    "prediction": "final train >= search val and repeat test table is present",
+    "measured": "ga_final_vs_val=1.000000/0.967885, bo_final_vs_val=1.000000/0.967885, canonical_test_gap=0.000000, repeat_rows=20, repeat_max_abs(test-val)=0.008583",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-S5",
+    "what": "budget race curves",
+    "prediction": "all strict clauses C1..C4 hold",
+    "measured": "C1_bo30_vs_rand30=nan>=0.96356193; C2_ga30_vs_rand30=0.96330355>=0.96356193; C3_first_ga_over_rand=4; C4_bo_final_vs_ga_final@28=0.96678867>=0.96330355; failing=['C1', 'C2']",
+    "verdict": "NOT HELD"
+  },
+  {
+    "id": "T-S6",
+    "what": "activation ablation",
+    "prediction": "activation and B not fully separable",
+    "measured": "not run by amendment A14 (time)",
+    "verdict": "NOT RUN"
+  },
+  {
+    "id": "T-S7",
+    "what": "lr confound mini-grid check",
+    "prediction": "B=1024 improves at higher lr and gap shrinks",
+    "measured": "clause_a_all=True, clause_b_all=True, clause_c_relu=True, relu_best_lr=1.0, relu_best_B=16",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-S8",
+    "what": "patience diagnostic reruns",
+    "prediction": "sigmoid128 and tanh512 rise by >=0.02 vs frozen rule",
+    "measured": "sigmoid128_delta=0.05177509, tanh512_delta=0.03804004, clauses=(True,True)",
+    "verdict": "PASS"
+  }
+]

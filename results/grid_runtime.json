@@ -1,0 +1,13 @@
+{
+  "preprocessing": "inverted",
+  "lr": 0.3,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "elapsed_seconds": 736.0914881229401,
+  "n_runs": 195
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "T-C1",
+    "what": "GPU determinism (same and cross process)",
+    "prediction": "bit-identical for same seed, different for different seeds",
+    "measured": "same_proc=True, cross_proc=True, diff_seed=True, f1=0.95064090/0.95064090/0.94790860",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-C2",
+    "what": "macro-F1 implementation vs sklearn and hand example",
+    "prediction": "exact match",
+    "measured": "max_abs_diff=0.000e+00, hand_diff=0.000e+00",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-C3",
+    "what": "no test leakage and split stability",
+    "prediction": "fitness unchanged under test perturbation",
+    "measured": "fitness_baseline=0.95064090, fitness_perturbed=0.95064090, disjoint=True, hash_stable=True",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-C4",
+    "what": "shuffled-label leakage control",
+    "prediction": "validation F1 < 0.15 and near majority baseline",
+    "measured": "best_f1=0.11136616, majority_f1=0.02063118",
+    "verdict": "NOT HELD"
+  },
+  {
+    "id": "T-C5",
+    "what": "tiny overfit on 100 samples",
+    "prediction": "training macro-F1 >= 0.99",
+    "measured": "final_train_f1=1.00000000, epochs=500",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-C6",
+    "what": "steps per epoch equals ceil(n/B)",
+    "prediction": "all tested B values match ceil(n/B)",
+    "measured": "B=16:obs=476,exp=476; B=100:obs=77,exp=77; B=1024:obs=8,exp=8; B=7613:obs=1,exp=1; B=7614:obs=1,exp=1",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-C7",
+    "what": "activation wiring vs NumPy forward",
+    "prediction": "outputs match within float tolerance",
+    "measured": "max_abs_error=1.788e-07",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-C8",
+    "what": "convergence logic synthetic fail-before/pass-after",
+    "prediction": "old rule fails before rise; new rule passes boundary cases",
+    "measured": "old_stop=6, new_stop=30, exact_delta_stop=5, late_stop=7, plateau_stop=4",
+    "verdict": "PASS"
+  }
+]

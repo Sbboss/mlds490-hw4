@@ -1,0 +1,14 @@
+{
+  "clause_a_all": true,
+  "clause_b_all": true,
+  "clause_c_relu": true,
+  "relu_best_lr": 1.0,
+  "relu_best_B_at_best_lr": 16,
+  "relu_b_scores_at_best_lr": {
+    "16": 0.9656296635826572,
+    "64": 0.9655775071251663,
+    "256": 0.9589582726039921,
+    "1024": 0.9507399726926926
+  },
+  "overall_pass": true
+}

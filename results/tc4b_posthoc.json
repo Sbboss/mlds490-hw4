@@ -1,0 +1,12 @@
+{
+  "id": "T-C4b (post hoc)",
+  "what": "null simulation for shuffled-label max-over-epochs macro-F1",
+  "prediction": "observed shuffled-label best F1 is inside the 95% null band",
+  "measured": "observed=0.11136616, null95=[0.10775650, 0.12218474], epochs=30, repeats=2000",
+  "verdict": "PASS",
+  "observed": 0.11136616301872138,
+  "null95_lo": 0.10775649520169432,
+  "null95_hi": 0.12218473987148082,
+  "epochs": 30,
+  "repeats": 2000
+}

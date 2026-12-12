@@ -1,0 +1,3 @@
+lr,mean_best_f1,std_best_f1,mean_best_epoch,converged_false_runs,diverged_runs,suspicious_plateau_runs
+0.6,0.94105014,0.02492960,46.39,0,0,0
+1.0,0.94482601,0.02409237,39.33,0,0,0

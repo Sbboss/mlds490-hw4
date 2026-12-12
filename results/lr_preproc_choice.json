@@ -1,0 +1,6 @@
+{
+  "preprocessing": "inverted",
+  "lr": 0.3,
+  "mean_best_f1": 0.9297521207123977,
+  "tie_rule": "within_0.005_choose_smaller_lr_then_raw"
+}

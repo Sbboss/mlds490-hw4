@@ -1,0 +1,13 @@
+"""Global constants for HW4."""
+
+FIT_SEED = 0
+
+MIN_EPOCHS = 30
+PATIENCE = 10
+MIN_DELTA = 1e-3
+MAX_EPOCHS = 300
+
+INPUT_DIM = 784
+HIDDEN_DIM = 128
+NUM_CLASSES = 10
+

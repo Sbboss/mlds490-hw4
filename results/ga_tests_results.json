@@ -1,0 +1,79 @@
+[
+  {
+    "id": "T-G1",
+    "what": "roulette frequencies",
+    "prediction": "chi-square p>0.01 and zero-sum fallback uniform",
+    "measured": "p_main=0.0840, p_zero=0.1829, reason_zero=uniform_fallback",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-G2",
+    "what": "one-point crossover invariants",
+    "prediction": "uniform cuts in 1..L-1 and p_c=0 gives copies",
+    "measured": "cut_p=0.1006, cut_min=1, cut_max=11, p0_copy=True",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-G3",
+    "what": "age-based selection invariants",
+    "prediction": "ages stay below A_max and pop size fixed",
+    "measured": "no_age_ge_amax=True, pop_size_ok=True, removal_exercised=True",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-G4",
+    "what": "decode validity across 4096 chromosomes",
+    "prediction": "all valid after repair and broad B coverage",
+    "measured": "valid=True, unique_B=582, repairs=1024",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-G5",
+    "what": "GA optimizes synthetic objective",
+    "prediction": "find optimum region in >=8/10 seeds",
+    "measured": "success=10/10",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-G6",
+    "what": "operators-off behavior",
+    "prediction": "unique genotype count can only shrink",
+    "measured": "unique_sequence=[6, 3, 2, 1, 1, 1, 1, 1]",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-G7",
+    "what": "invalid chromosome repair enforcement",
+    "prediction": "invalid code 3 never survives in population",
+    "measured": "repair_count=22",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-G8",
+    "what": "GA determinism under seed control",
+    "prediction": "same seed identical, different seed differs",
+    "measured": "same_seed_equal=True, diff_seed_differs=True",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-G9",
+    "what": "GA vs random on real objective",
+    "prediction": "GA median >= random median at equal unique budget",
+    "measured": "ga_median=0.96124728, random_median=0.96301322, budget=30, seeds=10",
+    "verdict": "NOT HELD"
+  },
+  {
+    "id": "T-G10",
+    "what": "GA hyperparameter sensitivity",
+    "prediction": "mutation 1/L converges fastest",
+    "measured": "not run by amendment A14 (time)",
+    "verdict": "NOT RUN"
+  },
+  {
+    "id": "T-G11",
+    "what": "last-gen best vs best-ever",
+    "prediction": "at least one seed differs",
+    "measured": "diff_seeds=3/10",
+    "verdict": "PASS"
+  }
+]

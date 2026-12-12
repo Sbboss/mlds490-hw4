@@ -1,0 +1,7 @@
+{
+  "sigmoid_B128_delta": 0.05177508986966539,
+  "tanh_B512_delta": 0.03804004252737414,
+  "clause_sigmoid": true,
+  "clause_tanh": true,
+  "overall_pass": true
+}

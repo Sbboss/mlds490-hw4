@@ -1,0 +1,51 @@
+[
+  {
+    "id": "T-B1",
+    "what": "BO synthetic optimization",
+    "prediction": ">=8/10 seeds within 1% optimum",
+    "measured": "success=10/10",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-B2",
+    "what": "encoding distribution and bounds",
+    "prediction": "1/3 activation mass each and valid B bounds",
+    "measured": "counts=[33455, 33364, 33181], p_act=0.5575, Bmin=16, Bmax=1024",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-B3",
+    "what": "BO duplicate rounded probes",
+    "prediction": "duplicates appear late in BO",
+    "measured": "seed0_duplicates=1, mean_duplicates=2.80",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-B4",
+    "what": "BO vs random on real objective",
+    "prediction": "BO median >= random median",
+    "measured": "bo_median=0.96590788, random_median=0.96301322",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-B5",
+    "what": "BO reproducibility by random_state",
+    "prediction": "same state same probes, different state differs",
+    "measured": "same_equal=True, diff_state_diff=True",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-B6",
+    "what": "progress log max equals probe max",
+    "prediction": "same best value in log and csv/probes",
+    "measured": "max_log=0.96788530, max_probe=0.96788531",
+    "verdict": "PASS"
+  },
+  {
+    "id": "T-B7",
+    "what": "acquisition sensitivity",
+    "prediction": "kappa tradeoff exists",
+    "measured": "not run by amendment A14 (time)",
+    "verdict": "NOT RUN"
+  }
+]

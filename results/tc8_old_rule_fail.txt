@@ -1,0 +1,5 @@
+Synthetic sequence test for old vs new convergence rule
+sequence_len=37 rise_starts_epoch=13
+old_rule_stop_epoch=6, old_rule_best_epoch=1, old_rule_best=0.040000
+new_rule_stop_epoch=30, new_rule_best_epoch=17, new_rule_best=0.550000
+old_failed_before_rise=True

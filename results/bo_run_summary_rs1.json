@@ -1,0 +1,25 @@
+{
+  "run_id": "rs1",
+  "random_state": 1,
+  "init_points": 5,
+  "n_iter": 25,
+  "kappa": 2.576,
+  "bayes_opt_version": "3.4.0",
+  "best": {
+    "log2B": 4.3568112864851685,
+    "act_idx": 0.4596495832009364,
+    "B": 20,
+    "activation": "relu",
+    "fitness": 0.965692035704358,
+    "best_epoch": 16,
+    "epochs_run": 30,
+    "converged": true,
+    "suspicious_plateau": false,
+    "seconds": 5.9310032851062715
+  },
+  "n_calls": 30,
+  "n_evaluations": 26,
+  "n_cache_hits": 4,
+  "duplicate_calls_after_rounding": 4,
+  "wall_seconds": 96.15754699707031
+}

@@ -1,0 +1,6 @@
+seed,best_B_last,best_act_last,best_fitness_last,n_evaluations,n_cache_hits,wall_seconds
+0,18,relu,0.96788531,145,455,521.510814
+1,18,relu,0.96788531,102,498,368.026465
+2,18,relu,0.96788531,120,480,510.039347
+3,18,relu,0.96788531,124,476,490.365385
+4,18,relu,0.96788531,110,490,418.104840

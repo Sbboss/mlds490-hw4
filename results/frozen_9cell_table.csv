@@ -1,0 +1,10 @@
+activation,B,mean_best_f1,mean_best_epoch,converged_false_runs,diverged_runs,suspicious_plateau_runs
+relu,16,0.96389121,22.00,0,0,0
+relu,128,0.94927475,36.00,0,0,0
+relu,1024,0.91353587,72.50,0,0,0
+sigmoid,16,0.95338184,37.50,0,0,0
+sigmoid,128,0.90035979,48.00,0,0,0
+sigmoid,1024,0.88582977,126.00,0,0,0
+tanh,16,0.95824972,21.50,0,0,0
+tanh,128,0.94667932,56.00,0,0,0
+tanh,1024,0.89656680,67.50,0,0,0

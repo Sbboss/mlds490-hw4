@@ -1,0 +1,6 @@
+random_state,best_B,best_act,best_fitness,duplicates,n_evaluations,n_cache_hits,wall_seconds
+0,18,relu,0.96788531,1,29,1,120.108366
+1,20,relu,0.96569204,4,26,4,96.157547
+2,20,relu,0.96569204,2,28,2,112.043658
+3,18,relu,0.96788531,2,28,2,108.804080
+4,20,relu,0.96569204,1,29,1,98.441885

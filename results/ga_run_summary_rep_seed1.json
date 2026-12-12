@@ -1,0 +1,28 @@
+{
+  "run_id": "rep_seed1",
+  "seed": 1,
+  "population": 20,
+  "generations": 15,
+  "pc": 0.8,
+  "pm": 0.08333333333333333,
+  "amax": 3,
+  "best_last": {
+    "B": 18,
+    "activation": "relu",
+    "fitness": 0.9678853104273071,
+    "best_epoch": 25,
+    "epochs_run": 35
+  },
+  "best_ever": {
+    "B": 18,
+    "activation": "relu",
+    "fitness": 0.9678853104273071,
+    "best_epoch": 25,
+    "epochs_run": 35
+  },
+  "repair_count": 6,
+  "n_calls": 600,
+  "n_evaluations": 102,
+  "n_cache_hits": 498,
+  "wall_seconds": 368.02646493911743
+}
