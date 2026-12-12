@@ -34,6 +34,11 @@ python scripts/run_grid.py            # ground truth: 13 B values x 3 activation
 python scripts/run_ga.py --seed 0     # Part 1
 python scripts/run_bo.py --random-state 0   # Part 2
 python scripts/final_train.py         # retrain on train+val, test macro-F1, training curves
+python scripts/run_random.py         # random-search baseline
+python scripts/run_repeats.py         # GA and BO repeats
+python scripts/eval_repeats_test.py   # test F1 of each repeat
+python scripts/run_ts7_lrf_confound.py        # learning-rate check
+python scripts/run_ts8_patience_diagnostic.py # stopping-rule check
 python validation/run_core_tests.py
 python validation/run_ga_tests.py
 python validation/run_bo_tests.py
